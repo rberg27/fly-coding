@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desktop Review - Fly Coding</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="desktop-review.css">
+</head>
+<body>
+    <div class="review-container">
+        <header>
+            <button id="backBtn" class="btn-back">← Back to Dashboard</button>
+            <h1>Desktop Review</h1>
+            <p class="tagline">Review changes before merging to main</p>
+        </header>
+
+        <main>
+            <!-- Project Info -->
+            <div class="card project-info">
+                <h2 id="projectName">Project Name</h2>
+                <div class="branch-info">
+                    <span class="branch-label">Branch:</span>
+                    <span class="branch-name" id="branchName">agent-work</span>
+                    <span class="arrow">→</span>
+                    <span class="branch-name main">main</span>
+                </div>
+            </div>
+
+            <!-- Diff Summary -->
+            <div class="card diff-summary">
+                <h2>Changes Summary</h2>
+                <div class="diff-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon files">📄</div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="filesChanged">0</span>
+                            <span class="stat-label">files changed</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon additions">+</div>
+                        <div class="stat-content">
+                            <span class="stat-value green" id="insertions">0</span>
+                            <span class="stat-label">insertions</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon deletions">−</div>
+                        <div class="stat-content">
+                            <span class="stat-value red" id="deletions">0</span>
+                            <span class="stat-label">deletions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="files-list" id="filesList">
+                    <!-- Files will be dynamically added -->
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="actions-section">
+                <div class="card">
+                    <h2>Actions</h2>
+                    <div class="action-buttons">
+                        <button id="viewDiffBtn" class="btn-secondary">
+                            <span class="btn-icon">👁️</span>
+                            View Full Diff
+                        </button>
+                        <button id="mergeBtn" class="btn-primary">
+                            <span class="btn-icon">🔀</span>
+                            Merge to Main
+                        </button>
+                    </div>
+                    <div class="merge-warning">
+                        <p>⚠️ Merging will integrate all changes into the main branch. Make sure to review the diff first.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading State -->
+            <div id="loadingState" class="loading-state" style="display: none;">
+                <p>Loading changes...</p>
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="empty-state" style="display: none;">
+                <p>No changes to review</p>
+            </div>
+
+            <!-- Merge Success -->
+            <div id="successState" class="success-state" style="display: none;">
+                <div class="success-content">
+                    <div class="success-icon">✓</div>
+                    <h2>Successfully Merged!</h2>
+                    <p>All changes have been merged to main branch.</p>
+                    <button id="backToDashboardBtn" class="btn-primary">
+                        Back to Dashboard
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="desktop-review.js"></script>
+</body>
+</html>

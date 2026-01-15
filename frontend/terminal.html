@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fly Coding - Terminal</title>
+    <link rel="stylesheet" href="terminal.css">
+</head>
+<body>
+    <div class="terminal-container">
+        <header class="terminal-header">
+            <h1>Fly Coding Terminal</h1>
+            <div class="status-indicator">
+                <span id="status-dot" class="status-dot disconnected"></span>
+                <span id="status-text">Disconnected</span>
+            </div>
+        </header>
+
+        <div class="terminal-window">
+            <div id="terminal-output" class="terminal-output">
+                <div class="system-message">Initializing terminal...</div>
+            </div>
+
+            <div class="terminal-input-wrapper">
+                <span class="terminal-prompt">$</span>
+                <input
+                    type="text"
+                    id="terminal-input"
+                    class="terminal-input"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                    autofocus
+                />
+            </div>
+        </div>
+
+        <div class="terminal-controls">
+            <button id="connect-btn" class="btn btn-primary">Connect</button>
+            <button id="disconnect-btn" class="btn btn-secondary" disabled>Disconnect</button>
+            <button id="restart-btn" class="btn btn-warning" disabled>Restart</button>
+            <button id="clear-btn" class="btn btn-secondary">Clear</button>
+        </div>
+    </div>
+
+    <script src="terminal.js"></script>
+</body>
+</html>

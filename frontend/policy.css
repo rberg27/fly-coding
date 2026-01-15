@@ -1,0 +1,169 @@
+/* Policy Screen Styles */
+
+body {
+    padding: 0;
+    align-items: flex-start;
+}
+
+.policy-container {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 900px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    margin: 20px auto;
+}
+
+.btn-back {
+    background: transparent;
+    border: 1px solid #ddd;
+    color: #666;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9em;
+    margin-bottom: 20px;
+    transition: all 0.2s;
+}
+
+.btn-back:hover {
+    background: #f7f7f7;
+    border-color: #999;
+    color: #333;
+}
+
+.policy-section {
+    margin-bottom: 30px;
+}
+
+.policy-section h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.policy-intro {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.policy-content {
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.policy-content h3 {
+    color: #333;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    padding-top: 20px;
+    border-top: 2px solid #e0e0e0;
+}
+
+.policy-content h3:first-child {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+}
+
+.policy-block {
+    background: white;
+    border-left: 4px solid #667eea;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.policy-block h4 {
+    color: #667eea;
+    margin-bottom: 10px;
+    font-size: 1em;
+}
+
+.policy-block ul,
+.policy-block ol {
+    margin-left: 20px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.policy-block li {
+    margin-bottom: 8px;
+}
+
+.policy-block p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.email-display {
+    margin: 15px 0;
+}
+
+#emailInput {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+#emailInput:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.email-hint {
+    font-size: 0.9em;
+    color: #999;
+    margin-top: 8px;
+}
+
+.actions {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 2px solid #e0e0e0;
+}
+
+.btn-large {
+    min-width: 300px;
+    font-size: 1.2em;
+    padding: 18px 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .policy-container {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .policy-content {
+        padding: 15px;
+    }
+
+    .policy-block {
+        padding: 12px 15px;
+    }
+
+    .btn-large {
+        min-width: 100%;
+        font-size: 1.1em;
+        padding: 16px 30px;
+    }
+
+    #emailInput {
+        max-width: 100%;
+    }
+}

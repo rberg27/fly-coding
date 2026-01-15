@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Project - Fly Coding</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="terminal.css">
+    <link rel="stylesheet" href="planning.css">
+</head>
+<body>
+    <div class="planning-container">
+        <header>
+            <button id="backBtn" class="btn-back">← Back to Hub</button>
+            <h1>Plan Your Project</h1>
+            <p class="tagline">Talk to the agent about what you want to build</p>
+        </header>
+
+        <main>
+            <!-- Quick Start Form (Optional) -->
+            <div id="quickStartForm" class="quick-start-form">
+                <div class="form-group">
+                    <label for="projectName">Project Name</label>
+                    <input
+                        type="text"
+                        id="projectName"
+                        placeholder="My Awesome Project"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="actions">
+                    <button id="startConversationBtn" class="btn-primary">
+                        Start Conversation
+                    </button>
+                </div>
+            </div>
+
+            <!-- Terminal for Planning Conversation -->
+            <div id="terminalContainer" class="terminal-container" style="display: none;">
+                <div class="terminal-header">
+                    <h3>Planning Session</h3>
+                    <div class="terminal-controls">
+                        <button id="continueBtn" class="btn-continue" disabled>
+                            Continue to Plan →
+                        </button>
+                    </div>
+                </div>
+
+                <div id="terminal" class="terminal"></div>
+
+                <div class="terminal-input-container">
+                    <input
+                        type="text"
+                        id="terminalInput"
+                        class="terminal-input"
+                        placeholder="Type your message..."
+                        autocomplete="off"
+                        disabled
+                    >
+                    <button id="sendBtn" class="btn-send" disabled>Send</button>
+                </div>
+            </div>
+
+            <div id="status" class="status-message" style="display: none;"></div>
+        </main>
+    </div>
+
+    <script src="planning.js"></script>
+</body>
+</html>

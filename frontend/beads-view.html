@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEADS View - Fly Coding</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="beads-view.css">
+</head>
+<body>
+    <div class="beads-container">
+        <header>
+            <button id="backBtn" class="btn-back">← Back to Dashboard</button>
+            <h1>BEADS Issues</h1>
+            <p class="tagline">Track your project's task progress</p>
+        </header>
+
+        <main>
+            <!-- Overall Progress -->
+            <div class="progress-section">
+                <div class="progress-stats">
+                    <div class="stat-item">
+                        <span class="stat-value" id="totalIssues">0</span>
+                        <span class="stat-label">Total Tasks</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="completedIssues">0</span>
+                        <span class="stat-label">Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="inProgressIssues">0</span>
+                        <span class="stat-label">In Progress</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="openIssues">0</span>
+                        <span class="stat-label">Open</span>
+                    </div>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar">
+                        <div class="progress-segment completed" id="completedSegment" style="width: 0%"></div>
+                        <div class="progress-segment in-progress" id="inProgressSegment" style="width: 0%"></div>
+                        <div class="progress-segment open" id="openSegment" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-labels">
+                        <span class="label-completed">Completed</span>
+                        <span class="label-in-progress">In Progress</span>
+                        <span class="label-open">Open</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Issues by Status -->
+            <div class="issues-section">
+                <div class="status-column">
+                    <div class="status-header open-header">
+                        <h2>Open</h2>
+                        <span class="count" id="openCount">0</span>
+                    </div>
+                    <div class="issues-list" id="openIssues"></div>
+                </div>
+
+                <div class="status-column">
+                    <div class="status-header progress-header">
+                        <h2>In Progress</h2>
+                        <span class="count" id="progressCount">0</span>
+                    </div>
+                    <div class="issues-list" id="inProgressIssues"></div>
+                </div>
+
+                <div class="status-column">
+                    <div class="status-header completed-header">
+                        <h2>Completed</h2>
+                        <span class="count" id="completedCount">0</span>
+                    </div>
+                    <div class="issues-list" id="completedIssues"></div>
+                </div>
+            </div>
+
+            <!-- Loading State -->
+            <div id="loadingState" class="loading-state" style="display: none;">
+                <p>Loading issues...</p>
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="empty-state" style="display: none;">
+                <p>No issues found for this project</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="beads-view.js"></script>
+</body>
+</html>

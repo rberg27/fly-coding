@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Fly Coding</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="desktop.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="header-left">
+                <h1 id="projectName">My Project</h1>
+                <div class="status-indicator">
+                    <span class="status-dot" id="statusDot"></span>
+                    <span class="status-text" id="statusText">Initializing...</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <button id="viewDesktopBtn" class="btn-secondary">
+                    View Desktop →
+                </button>
+            </div>
+        </header>
+
+        <main class="dashboard-main">
+            <!-- Left Column: Agent Info & Questions -->
+            <div class="left-column">
+                <!-- Progress Section -->
+                <div class="card">
+                    <h2>Progress</h2>
+                    <div class="progress-stats">
+                        <div class="stat">
+                            <span class="stat-value" id="completedIssues">0</span>
+                            <span class="stat-label">/ <span id="totalIssues">0</span> tasks complete</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pending Question Section -->
+                <div class="card" id="questionCard" style="display: none;">
+                    <h2>Agent Needs Your Input</h2>
+                    <div class="question-content">
+                        <p class="question-text" id="questionText"></p>
+                        <div class="question-options" id="questionOptions">
+                            <!-- Options will be dynamically added -->
+                        </div>
+                        <div class="question-context" id="questionContext" style="display: none;">
+                            <small></small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- No Question Message -->
+                <div class="card" id="noQuestionCard">
+                    <h2>Agent Status</h2>
+                    <p class="info-text">The agent is working autonomously. You'll be notified when input is needed.</p>
+                </div>
+
+                <!-- Activity Log -->
+                <div class="card">
+                    <h2>Recent Activity</h2>
+                    <div class="activity-log" id="activityLog">
+                        <div class="activity-item">
+                            <span class="activity-time">Just now</span>
+                            <span class="activity-text">Project created</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Live Preview -->
+            <div class="right-column">
+                <div class="card preview-card">
+                    <div class="preview-header">
+                        <h2>Live Preview</h2>
+                        <button id="refreshPreviewBtn" class="btn-icon" title="Refresh preview">
+                            ↻
+                        </button>
+                    </div>
+                    <div class="preview-container">
+                        <iframe
+                            id="previewFrame"
+                            title="Project Preview"
+                            sandbox="allow-same-origin allow-scripts"
+                        ></iframe>
+                        <div class="preview-placeholder" id="previewPlaceholder">
+                            <p>Preview will appear here when the project starts building</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="desktop.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Plan - Fly Coding</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="review.css">
+</head>
+<body>
+    <div class="review-container">
+        <header>
+            <button id="backBtn" class="btn-back">← Back</button>
+            <h1>Review Plan</h1>
+            <p class="tagline">Review and edit the tasks for your project</p>
+        </header>
+
+        <main>
+            <div class="plan-summary">
+                <h2>Project Plan</h2>
+                <p class="plan-description">
+                    Based on your requirements, here's the plan to build your project:
+                </p>
+            </div>
+
+            <div id="issuesList" class="issues-list">
+                <!-- Issues will be dynamically added here -->
+            </div>
+
+            <div class="actions">
+                <button id="continuePolicyBtn" class="btn-primary">
+                    Continue to Policy →
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="review.js"></script>
+</body>
+</html>

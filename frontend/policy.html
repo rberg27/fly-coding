@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Policy - Fly Coding</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="policy.css">
+</head>
+<body>
+    <div class="policy-container">
+        <header>
+            <button id="backBtn" class="btn-back">← Back</button>
+            <h1>Agent Policy</h1>
+            <p class="tagline">Review the rules your agent will follow</p>
+        </header>
+
+        <main>
+            <div class="policy-section">
+                <h2>Default Policy</h2>
+                <p class="policy-intro">
+                    This policy defines how your agent will work autonomously and when it will ask for your input.
+                </p>
+
+                <div class="policy-content">
+                    <h3>Consult Rules</h3>
+                    <p><strong>When to ask the user for input:</strong></p>
+
+                    <div class="policy-block">
+                        <h4>ALWAYS Consult</h4>
+                        <ul>
+                            <li>Architecture decisions (e.g., which framework, database, or major library to use)</li>
+                            <li>Breaking changes that would affect existing functionality</li>
+                            <li>Security-related decisions (authentication methods, encryption, etc.)</li>
+                            <li>Deployment or infrastructure changes</li>
+                            <li>Major refactors that would restructure significant portions of the codebase</li>
+                            <li>Design choices that affect user experience</li>
+                        </ul>
+                    </div>
+
+                    <div class="policy-block">
+                        <h4>Usually Consult</h4>
+                        <ul>
+                            <li>Adding new dependencies or packages</li>
+                            <li>Changing API contracts or interfaces</li>
+                            <li>Database schema changes</li>
+                            <li>Configuration changes that affect production</li>
+                        </ul>
+                    </div>
+
+                    <div class="policy-block">
+                        <h4>Rarely Consult (Proceed with best judgment)</h4>
+                        <ul>
+                            <li>Bug fixes with clear solutions</li>
+                            <li>Code formatting and style improvements</li>
+                            <li>Adding tests</li>
+                            <li>Documentation updates</li>
+                        </ul>
+                    </div>
+
+                    <h3>Stuck Behavior</h3>
+                    <div class="policy-block">
+                        <h4>If you're stuck for more than 15 minutes:</h4>
+                        <ol>
+                            <li>Document the problem - Write down what you've tried</li>
+                            <li>Ask for help - Send a notification email with clear options (A/B/C)</li>
+                            <li>Wait for response before proceeding</li>
+                        </ol>
+                    </div>
+
+                    <h3>Notification Settings</h3>
+                    <div class="policy-block">
+                        <p>The agent will send email notifications to:</p>
+                        <div class="email-display">
+                            <input
+                                type="email"
+                                id="emailInput"
+                                placeholder="your-email@example.com"
+                                value=""
+                            >
+                        </div>
+                        <p class="email-hint">You'll receive questions when the agent needs your input.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="createProjectBtn" class="btn-primary btn-large">
+                    Create Project & Start Agent 🚀
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="policy.js"></script>
+</body>
+</html>
